@@ -1,0 +1,3 @@
+interface:
+  display_name: "Agent Context Optimizer"
+  short_description: "Audit and empirically optimize agent instructions"
